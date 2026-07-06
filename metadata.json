@@ -1,0 +1,8 @@
+{
+  "name": "Client Kanban",
+  "description": "A dynamic, client-based Kanban task manager",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
